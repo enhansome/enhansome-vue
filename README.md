@@ -4,7 +4,7 @@ Resource from plugin:github:github at repo://vuejs/awesome-vue/sha/14fa265df1bd0
 
 </p>
 
-## Awesome Vue.js [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@main/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,186 | 🐛 103 | 📅 2026-09-02 [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/vuejs/awesome-vue)
+## Awesome Vue.js [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@main/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,736 | 🐛 103 | 📅 2026-09-02 [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/vuejs/awesome-vue)
 
 > A curated list of awesome things related to Vue.js
 
@@ -154,9 +154,9 @@ Resource from plugin:github:github at repo://vuejs/awesome-vue/sha/14fa265df1bd0
 
 ### Official Resources
 
-* [Release Notes](https://github.com/vuejs/core/releases) ⭐ 55,091 | 🐛 994 | 🌐 TypeScript | 📅 2026-11-28
+* [Release Notes](https://github.com/vuejs/core/releases) ⭐ 55,119 | 🐛 989 | 🌐 TypeScript | 📅 2026-11-29
 * [Awesome Vite](https://github.com/vitejs/awesome-vite) ⭐ 17,299 | 🐛 161 | 🌐 JavaScript | 📅 2026-02-04
-* [IDE Language Support](https://github.com/vuejs/language-tools?tab=readme-ov-file#vue-language-tools) ⭐ 6,756 | 🐛 101 | 🌐 TypeScript | 📅 2026-11-21
+* [IDE Language Support](https://github.com/vuejs/language-tools?tab=readme-ov-file#vue-language-tools) ⭐ 6,757 | 🐛 91 | 🌐 TypeScript | 📅 2026-11-29
 * [Documentation](https://vuejs.org/)
 * [API Reference](https://vuejs.org/api/)
 * [GitHub Repo](https://github.com/vuejs/)
@@ -169,7 +169,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 * [unplugin-icons](https://github.com/unplugin/unplugin-icons) ⭐ 4,963 | 🐛 88 | 🌐 TypeScript | 📅 2026-09-11 - On-demand icon loader supporting all known popular icon sets
 * [Vue DevTools](https://github.com/vuejs/devtools) ⭐ 2,950 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-27 - Browser devtools extension for debugging Vue.js applications.
-* [vue-i18n](https://github.com/intlify/vue-i18n) ⭐ 2,721 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-28 - Internationalization plugin for Vue.js
+* [vue-i18n](https://github.com/intlify/vue-i18n) ⭐ 2,721 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-29 - Internationalization plugin for Vue.js
 
 ### External Resources
 
@@ -271,7 +271,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 ### Official Examples
 
-* [Vue.js TodoMVC](https://github.com/vuejs/vue/tree/dev/examples/todomvc) ⭐ 212,495 | 🐛 641 | 🌐 TypeScript | 📅 2024-10-10
+* [Vue.js TodoMVC](https://github.com/vuejs/vue/tree/dev/examples/todomvc) ⭐ 212,564 | 🐛 641 | 🌐 TypeScript | 📅 2024-10-10
 
 ### Tutorials
 
@@ -412,11 +412,11 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 ### Examples
 
-* [Vitesse Starter](https://github.com/antfu/vitesse) ⭐ 9,435 | 🐛 31 | 🌐 TypeScript | 📅 2026-10-06 ⛺️ Vue 3 starter inclode ( Layouts | i18n | UnoCSS | pinia | Markdown | Dark Mode | PWA | SSG | Component Auto-Importing | File-Based Router | Composition API | TypeScript)
+* [Vitesse Starter](https://github.com/antfu/vitesse) ⭐ 9,433 | 🐛 31 | 🌐 TypeScript | 📅 2026-10-06 ⛺️ Vue 3 starter inclode ( Layouts | i18n | UnoCSS | pinia | Markdown | Dark Mode | PWA | SSG | Component Auto-Importing | File-Based Router | Composition API | TypeScript)
 * [Vue Design System](https://github.com/viljamis/vue-design-system) ⭐ 2,193 | 🐛 59 | 🌐 JavaScript | 📅 2023-04-19 - An open source boilerplate for building UI Design Systems with Vue.js.
 * [umo editor](https://github.com/umodoc/editor) ⭐ 1,647 | 🐛 0 | 🌐 Vue | 📅 2026-11-15 - Umo Editor is an open-source document editor, based on Vue3 and Tiptap. Visit [Playground](https://demo.umodoc.com/editor?lang=en-US) for a fast experience.
 * [X-Flowchart-Vue](https://github.com/OXOYO/X-Flowchart-Vue) ⭐ 1,528 | 🐛 4 | 🌐 JavaScript | 📅 2025-05-14 - A flowchart editor with SVG and Vue
-* [Vitesse-lite Starter](https://github.com/antfu/vitesse-lite) ⭐ 1,251 | 🐛 4 | 🌐 TypeScript | 📅 2026-09-08 ⛺️ Lightweight version of Vitesse (Vue 3 Starter)
+* [Vitesse-lite Starter](https://github.com/antfu/vitesse-lite) ⭐ 1,251 | 🐛 5 | 🌐 TypeScript | 📅 2026-09-08 ⛺️ Lightweight version of Vitesse (Vue 3 Starter)
 * [**easy-vue**](https://github.com/TIGERB/easy-vue) ⭐ 901 | 🐛 22 | 🌐 Vue | 📅 2023-02-19 a easy example using the vue to implement easy web with vue 2.0, vuex 2.0, vue-router 2.0, vue-infinite-scroll 2.0, vue-progressbar 2.0 by [TIGERB](https://github.com/tigerb)
 * [Laravel + Nuxt.js boilerplate](https://github.com/acidjazz/laranuxt) ⭐ 687 | 🐛 10 | 🌐 PHP | 📅 2024-12-10 - by [@acidjazz](https://github.com/acidjazz)
 * [X-WebDesktop-Vue](https://github.com/OXOYO/X-WebDesktop-Vue) ⭐ 438 | 🐛 18 | 🌐 Vue | 📅 2025-12-27 - The WebDesktop system based on Vue
@@ -506,29 +506,29 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 ### Open Source
 
-* [slidev](https://github.com/slidevjs/slidev) ⭐ 49,663 | 🐛 192 | 🌐 TypeScript | 📅 2026-11-27 - Presentation Slides for Developers
+* [slidev](https://github.com/slidevjs/slidev) ⭐ 49,669 | 🐛 192 | 🌐 TypeScript | 📅 2026-11-29 - Presentation Slides for Developers
 
-* [YesPlayMusic](https://github.com/qier222/YesPlayMusic) ⭐ 33,789 | 🐛 27 | 🌐 C | 📅 2026-11-28 - High-looking third-party NetEase cloud player, support Windows / macOS / Linux :electron:
+* [YesPlayMusic](https://github.com/qier222/YesPlayMusic) ⭐ 33,804 | 🐛 26 | 🌐 C | 📅 2026-11-29 - High-looking third-party NetEase cloud player, support Windows / macOS / Linux :electron:
 
-* [Wiki.js](https://github.com/Requarks/wiki) ⭐ 29,407 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-23 - A modern, lightweight and powerful wiki app built on NodeJS, Git and Markdown
+* [Wiki.js](https://github.com/Requarks/wiki) ⭐ 29,408 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29 - A modern, lightweight and powerful wiki app built on NodeJS, Git and Markdown
 
-* [Bagisto](https://github.com/bagisto/bagisto) ⭐ 28,426 | 🐛 28 | 🌐 PHP | 📅 2026-11-25 - A Free and Opensource Laravel eCommerce framework built for all to build and scale your business.
+* [Bagisto](https://github.com/bagisto/bagisto) ⭐ 28,431 | 🐛 28 | 🌐 PHP | 📅 2026-11-25 - A Free and Opensource Laravel eCommerce framework built for all to build and scale your business.
 
-* [Dashy](https://github.com/lissy93/dashy) ⭐ 27,090 | 🐛 15 | 🌐 Vue | 📅 2026-11-27 - A self-hosted startpage, with an easy to use visual editor, status checking, themes, widgets and tons more
+* [Dashy](https://github.com/lissy93/dashy) ⭐ 27,104 | 🐛 15 | 🌐 Vue | 📅 2026-11-27 - A self-hosted startpage, with an easy to use visual editor, status checking, themes, widgets and tons more
 
 * [Stack Edit](https://github.com/benweet/stackedit/) ⭐ 23,109 | 🐛 731 | 🌐 JavaScript | 📅 2023-07-04 - In-browser Markdown editor
 
-* [Daily](https://github.com/dailynowco/daily) ⭐ 20,164 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-27 - Curated dev news delivered to your new tab 👩🏽‍💻
+* [Daily](https://github.com/dailynowco/daily) ⭐ 20,167 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-27 - Curated dev news delivered to your new tab 👩🏽‍💻
 
-* [Koel](https://github.com/phanan/koel) ⭐ 17,361 | 🐛 13 | 🌐 PHP | 📅 2026-11-28 - A personal music streaming server that works.
+* [Koel](https://github.com/phanan/koel) ⭐ 17,361 | 🐛 12 | 🌐 PHP | 📅 2026-11-29 - A personal music streaming server that works.
 
-* [MyIP](https://github.com/jason5ng32/MyIP) ⭐ 12,455 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-25 - All in one IP Toolbox. Easy to check what's your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR test, check website availability and more.
+* [MyIP](https://github.com/jason5ng32/MyIP) ⭐ 12,460 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-28 - All in one IP Toolbox. Easy to check what's your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR test, check website availability and more.
 
-* [douyin](https://github.com/zyronon/douyin) ⭐ 11,554 | 🐛 25 | 🌐 Vue | 📅 2026-07-21 - Imitate TikTok ，Vue Best practices on Mobile
+* [douyin](https://github.com/zyronon/douyin) ⭐ 11,552 | 🐛 25 | 🌐 Vue | 📅 2026-07-21 - Imitate TikTok ，Vue Best practices on Mobile
 
-* [vue-storefront](https://github.com/DivanteLtd/vue-storefront) ⭐ 10,963 | 🐛 51 | 📅 2026-06-09 - Vue.js Storefront - PWA for eCommerce. 100% offline, platform agnostic, headless, Magento2 supported.
+* [vue-storefront](https://github.com/DivanteLtd/vue-storefront) ⭐ 10,962 | 🐛 51 | 📅 2026-06-09 - Vue.js Storefront - PWA for eCommerce. 100% offline, platform agnostic, headless, Magento2 supported.
 
-* [Akaunting](https://github.com/akaunting/akaunting) ⭐ 10,354 | 🐛 3 | 🌐 PHP | 📅 2026-11-27 - A free and online accounting software for small businesses and freelancers based on Laravel and VueJS.
+* [Akaunting](https://github.com/akaunting/akaunting) ⭐ 10,353 | 🐛 3 | 🌐 PHP | 📅 2026-11-27 - A free and online accounting software for small businesses and freelancers based on Laravel and VueJS.
 
 * [nativescript-vue](https://github.com/rigor789/nativescript-vue) ⭐ 6,534 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-04 - A Vue.js implementation of the NativeScript renderer.
 
@@ -536,25 +536,25 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 * [MQTTX](https://github.com/emqx/MQTTX) ⭐ 5,113 | 🐛 91 | 🌐 TypeScript | 📅 2026-11-26 - Cross-platform MQTT 5.0 desktop client built with Vue.js, Typescript and Electron.
 
-* [astralapp](https://github.com/astralapp/astral) ⭐ 3,604 | 🐛 40 | 🌐 PHP | 📅 2026-10-29 - Organize Your GitHub Stars With Ease.
+* [astralapp](https://github.com/astralapp/astral) ⭐ 3,607 | 🐛 40 | 🌐 PHP | 📅 2026-10-29 - Organize Your GitHub Stars With Ease.
 
-* [CoreUI Vue Admin Template](https://github.com/coreui/coreui-free-vue-admin-template) ⭐ 3,408 | 🐛 3 | 🌐 Vue | 📅 2026-10-20 - Open Source Admin Template powered by Vue.js
+* [CoreUI Vue Admin Template](https://github.com/coreui/coreui-free-vue-admin-template) ⭐ 3,407 | 🐛 3 | 🌐 Vue | 📅 2026-10-20 - Open Source Admin Template powered by Vue.js
 
 * [PJ Blog](https://github.com/jcc/blog) ⭐ 2,848 | 🐛 39 | 🌐 PHP | 📅 2023-06-08 - Open source blog built with Laravel and Vue.js.
 
-* [Antares SQL](https://github.com/Fabio286/antares) ⭐ 2,672 | 🐛 131 | 🌐 Vue | 📅 2026-11-27 - Cross platform SQL client made to be simple and complete.
+* [Antares SQL](https://github.com/Fabio286/antares) ⭐ 2,672 | 🐛 131 | 🌐 Vue | 📅 2026-11-28 - Cross platform SQL client made to be simple and complete.
 
 * [Paper-Dashboard](https://github.com/creativetimofficial/vue-paper-dashboard) ⭐ 1,789 | 🐛 5 | 🌐 Vue | 📅 2024-10-25 -Creative Tim Paper Dashboard made for Vue
 
-* [EdgeChat](https://github.com/aozorae/Edgechat) ⭐ 1,478 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Open-source team chat built with Vue 3, Vite, and Cloudflare Workers, with group and direct messages, Telegram bridging, file sharing, and WebRTC voice calls.
+* [EdgeChat](https://github.com/aozorae/Edgechat) ⭐ 1,479 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Open-source team chat built with Vue 3, Vite, and Cloudflare Workers, with group and direct messages, Telegram bridging, file sharing, and WebRTC voice calls.
 
-* [GrandNode 2.0](https://github.com/grandnode/grandnode2/) ⭐ 1,341 | 🐛 25 | 🌐 C# | 📅 2026-11-28 - Open Source Cross Platform E-Commerce Solution based on .NET Core 5.0 and MongoDB / Azure CosmosDB / Amazon DocumentDB / VueJS
+* [GrandNode 2.0](https://github.com/grandnode/grandnode2/) ⭐ 1,341 | 🐛 20 | 🌐 C# | 📅 2026-11-29 - Open Source Cross Platform E-Commerce Solution based on .NET Core 5.0 and MongoDB / Azure CosmosDB / Amazon DocumentDB / VueJS
 
-* [MarkerOn](https://github.com/ifer47/markeron) ⭐ 1,245 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-27 - Lightweight screen annotation tool built with Tauri v2, Vue 3, and Canvas API for drawing, highlighting, and annotating anywhere on desktop.
+* [MarkerOn](https://github.com/ifer47/markeron) ⭐ 1,246 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - Lightweight screen annotation tool built with Tauri v2, Vue 3, and Canvas API for drawing, highlighting, and annotating anywhere on desktop.
 
 * [Laravel File Manager](https://github.com/alexusmai/laravel-file-manager) ⭐ 1,180 | 🐛 168 | 🌐 PHP | 📅 2026-05-12 - Powerful file manager for Laravel
 
-* [LogChimp](https://github.com/logchimp/logchimp) ⭐ 1,139 | 🐛 172 | 🌐 TypeScript | 📅 2026-11-27 - Open-source software to track your customer's feedback to build better products.
+* [LogChimp](https://github.com/logchimp/logchimp) ⭐ 1,138 | 🐛 182 | 🌐 TypeScript | 📅 2026-11-29 - Open-source software to track your customer's feedback to build better products.
 
 * [Laravel Enso](https://github.com/laravel-enso/enso) ⭐ 1,091 | 🐛 9 | 🌐 PHP | 📅 2026-08-11 - SPA Admin Panel built with Bulma, VueJS and Laravel, packing lots of features out of the box.
 
@@ -562,13 +562,13 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 * [QMK Configurator](https://github.com/qmk/qmk_configurator) ⭐ 852 | 🐛 102 | 🌐 JavaScript | 📅 2026-01-28 - QMK Firmware Keyboard Configuration UI in Vue.js.
 
-* [FavBox](https://github.com/dd3v/favbox) ⭐ 781 | 🐛 22 | 🌐 Vue | 📅 2026-10-25 - Local-first browser extension for smarter bookmark management with tags, search, duplicate and broken link detection. Built with Vue 3, Vite and IndexedDB.
+* [FavBox](https://github.com/dd3v/favbox) ⭐ 782 | 🐛 22 | 🌐 Vue | 📅 2026-10-25 - Local-first browser extension for smarter bookmark management with tags, search, duplicate and broken link detection. Built with Vue 3, Vite and IndexedDB.
 
 * [Light Bootstrap Dashboard](https://github.com/creativetimofficial/vue-light-bootstrap-dashboard) ⭐ 770 | 🐛 5 | 🌐 SCSS | 📅 2024-08-05 - Creative Tim Light Bootstrap Dashboard made for Vue
 
-* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 709 | 🐛 120 | 🌐 Go | 📅 2026-11-28 - Self-hosted collaborative documentation built with Nuxt 4, Tiptap and Yjs: live Prometheus charts as editor blocks, draft reviews with visual diffs, and an Electron desktop build.
+* [Oxynote](https://github.com/oxynote/oxynote) ⭐ 709 | 🐛 122 | 🌐 Go | 📅 2026-11-29 - Self-hosted collaborative documentation built with Nuxt 4, Tiptap and Yjs: live Prometheus charts as editor blocks, draft reviews with visual diffs, and an Electron desktop build.
 
-* [VueFinder File Library](https://github.com/n1crack/vuefinder) ⭐ 608 | 🐛 8 | 🌐 Vue | 📅 2026-11-22 - Web File Manager Library.
+* [VueFinder File Library](https://github.com/n1crack/vuefinder) ⭐ 608 | 🐛 8 | 🌐 Vue | 📅 2026-11-29 - Web File Manager Library.
 
 * [LeagueStats](https://github.com/vkaelin/LeagueStats) ⭐ 495 | 🐛 14 | 🌐 Vue | 📅 2026-07-17 - Statistics website for players of the online game League of Legends.
 
@@ -596,19 +596,19 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 * [npmcharts.com](https://github.com/cheapsteak/npmcharts.com) ⭐ 167 | 🐛 36 | 🌐 JavaScript | 📅 2025-05-23 - Compare npm packages and spot download trends.
 
-* [XIV ToDo](https://github.com/bourgeoisor/xivtodo) ⭐ 146 | 🐛 17 | 🌐 Vue | 📅 2026-11-21 - Dashboards, completion trackers, tailored weekly and daily checklists and tools for Final Fantasy XIV.
+* [XIV ToDo](https://github.com/bourgeoisor/xivtodo) ⭐ 146 | 🐛 18 | 🌐 Vue | 📅 2026-11-21 - Dashboards, completion trackers, tailored weekly and daily checklists and tools for Final Fantasy XIV.
 
 * [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) ⭐ 144 | 🐛 2 | 🌐 Java | 📅 2025-10-09 - ZuiOJ system developed using Vue2's UI and Java.
 
 * [Minimal Notes](https://github.com/vladocar/Minimal-Notes) ⭐ 141 | 🐛 3 | 🌐 HTML | 📅 2023-06-23 - Web app build with Vue.js
 
-* [DentalPin](https://github.com/martinezsalmeron/dentalpin) ⭐ 137 | 🐛 124 | 🌐 Python | 📅 2026-11-27 - Dental clinic management platform with appointment scheduling and a modular plugin architecture, built with Nuxt 3 and FastAPI.
+* [DentalPin](https://github.com/martinezsalmeron/dentalpin) ⭐ 137 | 🐛 94 | 🌐 Python | 📅 2026-11-29 - Dental clinic management platform with appointment scheduling and a modular plugin architecture, built with Nuxt 3 and FastAPI.
 
 * [Snippets.Ninja](https://github.com/dd3v/snippets.ninja) ⭐ 121 | 🐛 0 | 🌐 JavaScript | 📅 2026-02-21 - Progressive web application for code snippet management. Offline first. Open Source. App uses IndexedDB for local storage.
 
 * [Carpoolear](https://github.com/STS-Rosario/carpoolear) ⭐ 104 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-23 - The open source Vue.js frontend (mobile and cordova app) for the argentinian carpooling application: [Carpoolear](https://carpoolear.com.ar)
 
-* [OpenAPI 3 viewer](https://github.com/koumoul-dev/openapi-viewer) ⭐ 94 | 🐛 4 | 🌐 Vue | 📅 2026-11-27 - Browse and test a REST API described with the OpenAPI 3.0 Specification
+* [OpenAPI 3 viewer](https://github.com/koumoul-dev/openapi-viewer) ⭐ 93 | 🐛 4 | 🌐 Vue | 📅 2026-11-27 - Browse and test a REST API described with the OpenAPI 3.0 Specification
 
 * [CodeceptJS UI](https://github.com/codecept-js/ui) ⭐ 84 | 🐛 25 | 🌐 JavaScript | 📅 2026-10-13 - Cypress-liked UI for ✔️ CodeceptJS end 2 end tests ✔️.
 
@@ -658,7 +658,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 ### Commercial Products
 
-* [NocoDB](https://github.com/nocodb/nocodb) ⭐ 65,631 | 🐛 222 | 🌐 TypeScript | 📅 2026-11-28 - An opensource Airtable alternative.
+* [NocoDB](https://github.com/nocodb/nocodb) ⭐ 65,644 | 🐛 222 | 🌐 TypeScript | 📅 2026-11-28 - An opensource Airtable alternative.
 * [NxShell](https://github.com/nxshell/nxshell) ⭐ 1,250 | 🐛 148 | 🌐 JavaScript | 📅 2023-12-24 - An easy to use new terminal for SSH, which based on Electron and VueJS.
 * [Wijmo](https://wijmo.com/products/wijmo-5/) - A collection of UI controls with VueJS support.
 * [ChatWoot](https://www.chatwoot.com/) - Livechat and agent collaboration over Facebook messenger.
@@ -889,31 +889,31 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 *Set of components + responsive layout system*
 
-* [vuetify](https://github.com/vuetifyjs/vuetify) ⭐ 41,046 | 🐛 331 | 🌐 TypeScript | 📅 2026-11-28 - Material Component Framework for Vue.js 2.
+* [vuetify](https://github.com/vuetifyjs/vuetify) ⭐ 41,047 | 🐛 330 | 🌐 TypeScript | 📅 2026-11-29 - Material Component Framework for Vue.js 2.
 * [Element Plus](https://github.com/element-plus/element-plus) ⭐ 27,884 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-11-28 - A Vue 3 UI Framework.
-* [quasar-framework](https://github.com/quasarframework/quasar) ⭐ 27,196 | 🐛 52 | 🌐 JavaScript | 📅 2026-11-26 - Quasar Framework. Build responsive websites, hybrid mobile Apps and Electron apps using same code, with Vue.js 3.
-* [ant-design-vue](https://github.com/vueComponent/ant-design-vue) ⭐ 21,731 | 🐛 122 | 🌐 Vue | 📅 2026-11-27 - An enterprise-class UI components based on Ant Design and Vue 3.2.0
+* [quasar-framework](https://github.com/quasarframework/quasar) ⭐ 27,197 | 🐛 52 | 🌐 JavaScript | 📅 2026-11-26 - Quasar Framework. Build responsive websites, hybrid mobile Apps and Electron apps using same code, with Vue.js 3.
+* [ant-design-vue](https://github.com/vueComponent/ant-design-vue) ⭐ 21,733 | 🐛 122 | 🌐 Vue | 📅 2026-11-27 - An enterprise-class UI components based on Ant Design and Vue 3.2.0
 * [Naive UI](https://github.com/TuSimple/naive-ui) ⭐ 18,622 | 🐛 718 | 🌐 TypeScript | 📅 2026-11-14 - A Vue 3 Component Library Fairly Complete, Customizable Themes, Uses TypeScript, Not Too Slow Kinda Interesting
 * [BootstrapVue](https://github.com/bootstrap-vue/bootstrap-vue) ⭐ 14,401 | 🐛 201 | 🌐 JavaScript | 📅 2026-04-02 - Bootstrap v4 components and grid system for Vue.js.
-* [shadcn-vue](https://github.com/unovue/shadcn-vue) ⭐ 10,862 | 🐛 155 | 🌐 TypeScript | 📅 2026-11-28 - An unofficial, community-led Vue port of [shadcn/ui](https://github.com/shadcn-ui/ui) ⭐ 129,319 | 🐛 1,754 | 🌐 TypeScript | 📅 2026-11-27 (re-usable components built with Reka UI and Tailwind CSS).
-* [buefy](https://github.com/rafaelpimpa/buefy) ⭐ 9,506 | 🐛 78 | 🌐 Vue | 📅 2026-11-19 - Components based on Bulma framework.
-* [Nuxt UI](https://github.com/nuxt/ui) ⭐ 7,106 | 🐛 217 | 🌐 TypeScript | 📅 2026-11-26 - 125+ accessible and customizable components for Vue and Nuxt, built with Tailwind CSS and Reka UI.
-* [Reka UI](https://github.com/unovue/reka-ui) ⭐ 6,978 | 🐛 167 | 🌐 TypeScript | 📅 2026-11-28 - An open-source library of unstyled, accessible UI primitives for building high-quality design systems and web apps in Vue 3 (formerly Radix Vue).
+* [shadcn-vue](https://github.com/unovue/shadcn-vue) ⭐ 10,865 | 🐛 155 | 🌐 TypeScript | 📅 2026-11-28 - An unofficial, community-led Vue port of [shadcn/ui](https://github.com/shadcn-ui/ui) ⭐ 129,406 | 🐛 1,757 | 🌐 TypeScript | 📅 2026-11-27 (re-usable components built with Reka UI and Tailwind CSS).
+* [buefy](https://github.com/rafaelpimpa/buefy) ⭐ 9,507 | 🐛 78 | 🌐 Vue | 📅 2026-11-19 - Components based on Bulma framework.
+* [Nuxt UI](https://github.com/nuxt/ui) ⭐ 7,107 | 🐛 221 | 🌐 TypeScript | 📅 2026-11-26 - 125+ accessible and customizable components for Vue and Nuxt, built with Tailwind CSS and Reka UI.
+* [Reka UI](https://github.com/unovue/reka-ui) ⭐ 6,979 | 🐛 177 | 🌐 TypeScript | 📅 2026-11-29 - An open-source library of unstyled, accessible UI primitives for building high-quality design systems and web apps in Vue 3 (formerly Radix Vue).
 * [vuestic-ui](https://github.com/epicmaxco/vuestic-ui) ⭐ 3,746 | 🐛 533 | 🌐 Vue | 📅 2026-05-09 - A Vue.js 3.0 UI customizable UI Framework.
 * [element3](https://github.com/kkbjs/element3) ⭐ 3,269 | 🐛 46 | 🌐 JavaScript | 📅 2026-02-27 - A Vue.js 3.0 UI Toolkit for Web is based on element-ui
 * [heyui](https://github.com/heyui/heyui) ⭐ 2,534 | 🐛 57 | 🌐 Vue | 📅 2026-04-07 - (<https://www.heyui.top/en>) - A Vue.js 2.0 UI Toolkit for Web.
 * [Vexip UI](https://github.com/qmhc/vexip-ui) ⭐ 1,884 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-24 - A Vue 3 UI Library, Highly customizable property values, Full TypeScript, Performance should be good.
 * [Inkline](https://github.com/inkline/inkline/) ⭐ 1,467 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-27 - Inkline is the intuitive UI Components library that gives you a developer-friendly foundation for building Vue.js 3 Design Systems.
-* [oruga](https://github.com/oruga-ui/oruga) ⭐ 1,162 | 🐛 20 | 🌐 Vue | 📅 2026-11-28 - UI components for Vue.js without CSS framework dependency.
+* [oruga](https://github.com/oruga-ui/oruga) ⭐ 1,162 | 🐛 19 | 🌐 Vue | 📅 2026-11-29 - UI components for Vue.js without CSS framework dependency.
 * [MDBootstrap](https://github.com/mdbootstrap/Vue-Bootstrap-with-Material-Design) ⭐ 969 | 🐛 0 | 🌐 SCSS | 📅 2025-10-13 - Powerful UI toolkit based on the latest Bootstrap 4 and Vue 2.6.10, providing a set of slick, responsive page templates, layouts, components and widgets to rapidly build responsive, mobile-first websites and apps.
 * [zircle-ui](https://github.com/zircleUI/zircleUI) ⭐ 966 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-12 - A frontend library to develop zoomable user interfaces.
 * [flowbite-vue](https://github.com/themesberg/flowbite-vue) ⭐ 954 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-19 - Vue component library based on Tailwind CSS
 * [@Carbon/vue](https://github.com/carbon-design-system/carbon-components-vue) ⭐ 653 | 🐛 34 | 🌐 JavaScript | 📅 2026-11-10 - Carbon Design System components from the @carbon team.
 * [CoreUI for Vue.js](https://github.com/coreui/coreui-vue) ⭐ 637 | 🐛 3 | 🌐 MDX | 📅 2026-11-24 - CoreUI for Vue.js is a UI Component Library that offers a bunch of cross-browser, responsive, and lightweight Vue.js UI components.
 * [Wave UI](https://github.com/antoniandre/wave-ui) ⭐ 567 | 🐛 9 | 🌐 Vue | 📅 2026-11-16 - An emerging UI framework for Vue.js with only the bright side. ☀️
-* [Maz-UI](https://github.com/LouisMazel/maz-ui) ⭐ 565 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-28 - Lightweight and efficient library for Vue 3 & Nuxt 3 & 4 with 50+ components, theming, i18n and useful plugins and composables.
+* [Maz-UI](https://github.com/LouisMazel/maz-ui) ⭐ 565 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 - Lightweight and efficient library for Vue 3 & Nuxt 3 & 4 with 50+ components, theming, i18n and useful plugins and composables.
 * [BalmUI](https://github.com/balmjs/balm-ui) ⭐ 507 | 🐛 26 | 🌐 SCSS | 📅 2026-11-13 - A modular and customizable UI library based on Material Design and Vue 3.0
-* [OpenVue](https://github.com/openvi-foundation/openvue) ⭐ 462 | 🐛 551 | 🌐 Vue | 📅 2026-11-26 - MIT-licensed Vue 3 UI component library with a complete set of themable components, forked from PrimeVue 4.5.5.
+* [OpenVue](https://github.com/openvi-foundation/openvue) ⭐ 463 | 🐛 551 | 🌐 Vue | 📅 2026-11-26 - MIT-licensed Vue 3 UI component library with a complete set of themable components, forked from PrimeVue 4.5.5.
 * [Qui-max](https://github.com/Qvant-lab/qui-max) ⭐ 281 | 🐛 20 | 🌐 Vue | 📅 2024-07-19 - A Vue 3.x Design System for Web
 * [vue-material-adapter](https://github.com/pgbross/vue-material-adapter) ⭐ 103 | 🐛 5 | 🌐 JavaScript | 📅 2025-04-05 - Integration of Material Components for Vue.js which follows the best practices recommended by Google: Using Foundations and Adapters
 * [Stellar UI](https://github.com/ManukMinasyan/stellar-ui) ⭐ 44 | 🐛 4 | 🌐 TypeScript | 📅 2025-02-18 - Fully styled and customizable components for Vue 3.
@@ -935,16 +935,16 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 *UI frameworks for mobile*
 
-* [Ionic](https://github.com/ionic-team/ionic-framework) ⭐ 52,773 | 🐛 496 | 🌐 TypeScript | 📅 2026-11-27 - Mobile app development framework
+* [Ionic](https://github.com/ionic-team/ionic-framework) ⭐ 52,775 | 🐛 495 | 🌐 TypeScript | 📅 2026-11-27 - Mobile app development framework
 * [uni-app](https://github.com/dcloudio/uni-app) ⭐ 41,704 | 🐛 722 | 🌐 JavaScript | 📅 2026-11-28 - A cross-platform framework using Vue.js
-* [Framework7-Vue](https://github.com/framework7io/framework7) ⭐ 18,788 | 🐛 236 | 🌐 JavaScript | 📅 2026-11-27 - Build full-featured iOS & Android apps using Framework7 & Vue.
-* [vue-onsenui](https://github.com/OnsenUI/OnsenUI) ⭐ 8,851 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-17 - Mobile app development framework and SDK using HTML5 and JavaScript. Create beautiful and performant cross-platform mobile apps. Based on Web Components, and provides bindings for Angular 1, 2, React and Vue.js.
+* [Framework7-Vue](https://github.com/framework7io/framework7) ⭐ 18,786 | 🐛 237 | 🌐 JavaScript | 📅 2026-11-27 - Build full-featured iOS & Android apps using Framework7 & Vue.
+* [vue-onsenui](https://github.com/OnsenUI/OnsenUI) ⭐ 8,849 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-17 - Mobile app development framework and SDK using HTML5 and JavaScript. Create beautiful and performant cross-platform mobile apps. Based on Web Components, and provides bindings for Angular 1, 2, React and Vue.js.
 * [Native script](https://github.com/nativescript-vue/nativescript-vue) ⭐ 6,534 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-04 - Native mobile applications using NativeScript
 * [Vue Lynx](https://vue.lynxjs.org) - A Vue 3 custom renderer for [Lynx](https://lynxjs.org), rendering to native iOS and Android views and compiling to web from one codebase.
 
 *Set of components for mobile*
 
-* [vant](https://github.com/youzan/vant) ⭐ 24,428 | 🐛 253 | 🌐 TypeScript | 📅 2026-11-28 - A Vue.js 2.0 Mobile UI From YouZan.
+* [vant](https://github.com/youzan/vant) ⭐ 24,426 | 🐛 253 | 🌐 TypeScript | 📅 2026-11-28 - A Vue.js 2.0 Mobile UI From YouZan.
 * [NutUI](https://github.com/jdf2e/nutui/) ⭐ 6,518 | 🐛 22 | 🌐 Vue | 📅 2026-04-02 - A Vue.js 2.0 UI Toolkit for Mobile Web
 * [cube-ui](https://didi.github.io/cube-ui) - A fantastic mobile ui lib implement by Vue.js 2.
 * [mand-mobile](https://didi.github.io/mand-mobile) - A mobile UI toolkit, based on Vue.js 2, designed for financial scenes.
@@ -955,7 +955,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 *Set of components without layout system*
 
 * [keen-ui](https://github.com/JosephusPaye/Keen-UI) ⭐ 4,048 | 🐛 64 | 🌐 JavaScript | 📅 2023-08-16 - A lightweight collection of essential UI components written with Vue and inspired by Material Design.
-* [uiv](https://github.com/uiv-lib/uiv) ⭐ 937 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-28 - Bootstrap3 components implemented by Vue2.
+* [uiv](https://github.com/uiv-lib/uiv) ⭐ 937 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-28 - Bootstrap3 components implemented by Vue2.
 * [element-pro-components](https://github.com/tolking/element-pro-components) ⭐ 326 | 🐛 12 | 🌐 TypeScript | 📅 2026-07-31 A component library for Vue 3 base on element-plus
 * [@todovue/tv-ui](https://github.com/TODOvue/tv-ui) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-02-05 - A customizable, accessibility-first UI component library for Vue 3. [Docs](https://ui.todovue.blog/)
 * [Naive UI](https://www.naiveui.com/) - A Vue 3 Component Library. Fairly Complete, Theme Customizable, Uses TypeScript, Fast.
@@ -969,16 +969,16 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 *Set of admin template*
 
-* [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) ⭐ 33,881 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-26 - A modern vue admin. It is based on Vue3, vite and TypeScript. It's fast！ [Live demo](https://vben.vvbin.cn/)
-* [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) ⭐ 25,170 | 🐛 35 | 🌐 Go | 📅 2026-11-20 - 🚀Vite+Vue3+Gin development basic platform. [Live demo](https://demo.gin-vue-admin.com)
+* [vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) ⭐ 33,883 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-29 - A modern vue admin. It is based on Vue3, vite and TypeScript. It's fast！ [Live demo](https://vben.vvbin.cn/)
+* [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) ⭐ 25,167 | 🐛 35 | 🌐 Go | 📅 2026-11-20 - 🚀Vite+Vue3+Gin development basic platform. [Live demo](https://demo.gin-vue-admin.com)
 * [soybean-admin](https://github.com/soybeanjs/soybean-admin/blob/main/README.en_US.md) ⭐ 15,381 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25 - A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite5, TypeScript, Pinia, NaiveUI and UnoCSS.
-* [vuestic-admin](https://github.com/epicmaxco/vuestic-admin) ⭐ 10,955 | 🐛 80 | 🌐 Vue | 📅 2026-02-26 - Vue Admin Dashboard built with Vue 3 and `vuestic-ui`.
-* [Geeker-Admin](https://github.com/HalseySpicy/Geeker-Admin) ⭐ 8,096 | 🐛 77 | 🌐 Vue | 📅 2026-07-29 - A set of open source backend management framework based on Vue3 + TypeScript + Element Plus. [Live demo](https://admin.spicyboy.cn)
+* [vuestic-admin](https://github.com/epicmaxco/vuestic-admin) ⭐ 10,954 | 🐛 80 | 🌐 Vue | 📅 2026-02-26 - Vue Admin Dashboard built with Vue 3 and `vuestic-ui`.
+* [Geeker-Admin](https://github.com/HalseySpicy/Geeker-Admin) ⭐ 8,097 | 🐛 77 | 🌐 Vue | 📅 2026-07-29 - A set of open source backend management framework based on Vue3 + TypeScript + Element Plus. [Live demo](https://admin.spicyboy.cn)
 * [Admin One Vue 3 Tailwind dashboard](https://github.com/justboil/admin-one-vue-tailwind) ⭐ 2,468 | 🐛 33 | 🌐 Vue | 📅 2025-11-27 - Vue.js 3 Tailwind CSS admin template with dark mode.
 * [Vue Material Admin](https://github.com/tookit/vue-material-admin) ⭐ 2,348 | 🐛 22 | 🌐 Vue | 📅 2025-12-03 - A vue material design admin template [Online Demo](https://vma.isocked.com/#/dashboard)
 * [vue-admin-box](https://github.com/cmdparkour/vue-admin-box) ⭐ 1,838 | 🐛 1 | 🌐 Vue | 📅 2025-05-07 - The admin template based on vue3 and element-plus. [Live demo](https://cmdparkour.github.io/vue-admin-box/dist/)
 * [Materio-vuetify-vuejs-admin-template-free](https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free) ⭐ 970 | 🐛 0 | 🌐 Vue | 📅 2025-01-01 - A Production ready, carefully crafted, most comprehensive Vuetify Vuejs admin template. [Live demo](https://themeselection.com/demo/materio-vuetify-vuejs-admin-template-free/demo/dashboard)
-* [dashboard](https://github.com/zce/dashboard) ⭐ 558 | 🐛 15 | 🌐 Vue | 📅 2026-11-20 - A dashboard scaffolding based on vue.js created by vuejs/vue-cli 4.x. [Online Demo](https://dashboard.zce.me)
+* [dashboard](https://github.com/zce/dashboard) ⭐ 558 | 🐛 15 | 🌐 Vue | 📅 2026-11-28 - A dashboard scaffolding based on vue.js created by vuejs/vue-cli 4.x. [Online Demo](https://dashboard.zce.me)
 * [Mosaic - Vue Admin TailwindCSS template](https://github.com/cruip/vuejs-admin-dashboard-template) ⭐ 315 | 🐛 0 | 🌐 Vue | 📅 2025-03-02 - The All-in-one Tailwind CSS Admin Dashboard Template.
 * [argon-dashboard-vue3](https://github.com/ltv/argon-dashboard-vue3) ⭐ 169 | 🐛 5 | 🌐 Vue | 📅 2025-08-20 - Template, Element Plus & TailwindCSS 3, Vue3.
 * [vue-pro-sidebar](https://github.com/boussadjra/vue-pro-sidebar) ⭐ 83 | 🐛 9 | 🌐 Vue | 📅 2026-06-19 : A responsive template starter with the ecosystem configuration (vue-router, vuex), this boilerplate allows you to choose your preferred colors. [Live demo](https://boussadjra.github.io/vue-pro-sidebar)
@@ -990,20 +990,20 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 #### Server-side rendering
 
-* [Nuxt.js](https://github.com/nuxt/nuxt.js) ⭐ 61,129 | 🐛 476 | 🌐 TypeScript | 📅 2026-11-28 - Versatile Vue.js Framework.
+* [Nuxt.js](https://github.com/nuxt/nuxt.js) ⭐ 61,136 | 🐛 482 | 🌐 TypeScript | 📅 2026-11-29 - Versatile Vue.js Framework.
 
 #### Static website generator
 
 * [VuePress](https://github.com/vuejs/vuepress) ⭐ 22,714 | 🐛 602 | 🌐 JavaScript | 📅 2024-08-07 - Minimalistic Vue-powered static site generator.
-* [VitePress](https://github.com/vuejs/vitepress) ⭐ 18,534 | 🐛 390 | 🌐 TypeScript | 📅 2026-11-12 - Vite & Vue powered static site generator.
+* [VitePress](https://github.com/vuejs/vitepress) ⭐ 18,537 | 🐛 390 | 🌐 TypeScript | 📅 2026-11-12 - Vite & Vue powered static site generator.
 * [îles](https://github.com/ElMassimo/iles) ⭐ 1,161 | 🐛 41 | 🌐 TypeScript | 📅 2026-04-10 - Islands of interactivity, the joyful site generator
 * [Bloggrify](https://github.com/bloggrify/bloggrify) ⭐ 168 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-08 - Nuxt Content layer for blogging, with themes, SEO, RSS and analytics preconfigured.
 
 #### Other
 
 * [Fes.js](https://github.com/WeBankFinTech/fes.js/blob/master/README.en-US.md) ⭐ 1,659 | 🐛 15 | 🌐 TypeScript | 📅 2026-09-14 - An easy-to-use front-end application framework based on vue3.
-* [CabloyJS](https://github.com/zhennann/cabloy) ⭐ 988 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 The Ultimate NodeJS Full Stack Business Development Platform, based on KoaJS & EggJS & VueJS & Framework7
-* [vue-notion](https://github.com/janniks/vue-notion) ⭐ 919 | 🐛 24 | 🌐 Vue | 📅 2024-09-05 - An unofficial Notion renderer – Use Notion as a CMS for Vue (e.g. Nuxt)
+* [CabloyJS](https://github.com/zhennann/cabloy) ⭐ 987 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 The Ultimate NodeJS Full Stack Business Development Platform, based on KoaJS & EggJS & VueJS & Framework7
+* [vue-notion](https://github.com/janniks/vue-notion) ⭐ 918 | 🐛 24 | 🌐 Vue | 📅 2024-09-05 - An unofficial Notion renderer – Use Notion as a CMS for Vue (e.g. Nuxt)
 * [Vue-Low-Code](https://github.com/KlausSchaefers/vue-low-code) ⭐ 388 | 🐛 15 | 🌐 JavaScript | 📅 2025-10-20 - Low Code toolkit that can generate VUE apps from Quant-UX prototypes
 * [DataFormsJS](https://github.com/dataformsjs/dataformsjs) ⭐ 197 | 🐛 0 | 🌐 JavaScript | 📅 2025-07-31 - A minimal routing and web service framework that uses Vue as a templating engine.
 
@@ -1022,7 +1022,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 * [fit-screen](https://github.com/jp-liu/fit-screen) ⭐ 81 | 🐛 1 | 🌐 TypeScript | 📅 2024-12-11 - A vue component based on the scale large screen adaptive solution.
 * [vue-simple-drawer](https://github.com/dreambo8563/vue-simple-drawer) ⭐ 58 | 🐛 6 | 🌐 HTML | 📅 2024-10-18 - A tiny drawer panel with bounced animation, nest supported and theme customized. directions: left/right/up/down
 * [vue-stack-grid](https://github.com/chiribuc/vue-stack-grid) ⭐ 14 | 🐛 2 | 🌐 Vue | 📅 2026-08-17 - A Vue 3 component designed to make creating dynamic, responsive grid layouts easy and efficient.
-* [virtual-scroll](https://github.com/pdanpdan/virtual-scroll) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-08 - High-performance Vue 3 virtual scroll library designed to handle massive lists with ease. Supports vertical, horizontal, and bidirectional (grid) scrolling, dynamic item sizes using ResizeObserver, full support for Right-to-Left (RTL) layouts, build in a11y.
+* [virtual-scroll](https://github.com/pdanpdan/virtual-scroll) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - High-performance Vue 3 virtual scroll library designed to handle massive lists with ease. Supports vertical, horizontal, and bidirectional (grid) scrolling, dynamic item sizes using ResizeObserver, full support for Right-to-Left (RTL) layouts, build in a11y.
 
 ### UI Components
 
@@ -1030,7 +1030,7 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 
 *Tables / data grids*
 
-* [tanstack-table](https://github.com/tanstack/table) ⭐ 28,645 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-24 - Headless UI for building powerful tables & datagrids.
+* [tanstack-table](https://github.com/tanstack/table) ⭐ 28,653 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-24 - Headless UI for building powerful tables & datagrids.
 * [ag-grid-vue](https://github.com/ag-grid/ag-grid) ⭐ 15,702 | 🐛 85 | 🌐 TypeScript | 📅 2026-11-28 - Vue adaptor for ag-Grid.
 * [vxe-table](https://github.com/x-extends/vxe-table) ⭐ 8,633 | 🐛 1,345 | 🌐 TypeScript | 📅 2026-11-26 - Vue form/table solution.
 * [vue-cheetah-grid](https://github.com/future-architect/cheetah-grid) ⭐ 1,541 | 🐛 36 | 🌐 JavaScript | 📅 2026-08-20 - A high-performance grid engine that work on a canvas for Vue.js.
@@ -1062,16 +1062,16 @@ These projects are exceptionally high quality, have a proven trackrecord, and ar
 *Toaster / snackbar — Notify the user with a modeless temporary little popup*
 
 * [notivue](https://github.com/smastrom/notivue) ⭐ 870 | 🐛 7 | 🌐 TypeScript | 📅 2026-06-12 - Fully-featured notification system for Vue 3 and Nuxt 3.
-* [@kyvg/vue3-notification](https://github.com/kyvg/vue3-notification) ⭐ 402 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-16 - Vue 3 notification library
+* [@kyvg/vue3-notification](https://github.com/kyvg/vue3-notification) ⭐ 401 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-16 - Vue 3 notification library
 * [VueToastify](https://github.com/nandi95/vue-toastify) ⭐ 233 | 🐛 3 | 🌐 Vue | 📅 2025-03-15 - A fuss free notification component.
-* [Toastflow](https://github.com/adrianjanocko/toastflow) ⭐ 209 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - 💡 Headless toast (notification) engine + Vue 3 renderer (TS-first, CSS-first theming, highly customizable).
+* [Toastflow](https://github.com/adrianjanocko/toastflow) ⭐ 209 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - 💡 Headless toast (notification) engine + Vue 3 renderer (TS-first, CSS-first theming, highly customizable).
 
 #### Loader
 
 *Loaders / spinners / progress bars — Let the user know that something is loading*
 
 * [epic-spinners](https://github.com/epicmaxco/epic-spinners) ⭐ 3,910 | 🐛 8 | 🌐 Vue | 📅 2024-09-05 - Easy to use css spinners collection with vue.js integration.
-* [phantom-ui](https://github.com/Aejkatappaja/phantom-ui) ⭐ 819 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-27 - Structure-aware skeleton loader web component that measures your real DOM, supports Vue, React, Svelte and plain HTML.
+* [phantom-ui](https://github.com/Aejkatappaja/phantom-ui) ⭐ 818 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-27 - Structure-aware skeleton loader web component that measures your real DOM, supports Vue, React, Svelte and plain HTML.
 * [vue-ellipse-progress](https://github.com/setaman/vue-ellipse-progress) ⭐ 372 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-15 - A flexible Vue.js component to create beautiful animated circular progress bars and loaders
 * [vue-default-page](https://github.com/zero-one-code/vue-default-page) ⭐ 34 | 🐛 0 | 🌐 TypeScript | 📅 2024-07-26 - A Vue 3.0 plugin with built-in v-loading, v-skeleton, v-error and v-empty custom directives.
 * [vue-skeleton-content-loader](https://github.com/willmendesneto/vue-skeleton-content-loader) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-22 - Lightweight and accessible library to make beautiful, animated loading skeletons that automatically adapt to your Vue app
@@ -1127,7 +1127,7 @@ Tooltips / popovers
 
 #### Carousel
 
-* [swiper](https://github.com/nolimits4web/swiper) ⭐ 41,908 | 🐛 226 | 🌐 TypeScript | 📅 2026-11-27 - Official Swiper component for Vue 3. Tree shakable, SSR support, typing, a11y and a lot more
+* [swiper](https://github.com/nolimits4web/swiper) ⭐ 41,908 | 🐛 227 | 🌐 TypeScript | 📅 2026-11-27 - Official Swiper component for Vue 3. Tree shakable, SSR support, typing, a11y and a lot more
 * [@egjs/vue-flicking](https://github.com/naver/egjs-flicking/blob/master/packages/vue3-flicking/README.md) ⭐ 2,920 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-29 - It's reliable, flexible and extendable carousel for Vue.js 2 & 3.
 * [vue3-carousel](https://github.com/ismail9k/vue3-carousel) ⭐ 884 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-25 - A highly customizable, lightweight Vue 3 carousel component for your next awesome project.
 * [vue-flux](https://github.com/deulos/vue-flux) ⭐ 550 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-26 - Image slider which comes with 20 cool transitions.
@@ -1139,12 +1139,12 @@ Tooltips / popovers
 #### Charts
 
 * [vue-echarts](https://github.com/ecomfe/vue-echarts) ⭐ 10,749 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-28 - Vue.js component for Apache ECharts™.
-* [vue-chartjs](https://github.com/apertureless/vue-chartjs) ⭐ 5,713 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-28 - Vue.js wrapper for Chart.js.
-* [vue-data-ui](https://github.com/graphieros/vue-data-ui) ⭐ 2,458 | 🐛 0 | 🌐 Vue | 📅 2026-11-24 - Vue 3 chart library with 60+ components. Official site: <https://vue-data-ui.graphieros.com/>
-* [vue-apexcharts](https://github.com/apexcharts/vue-apexcharts) ⭐ 1,339 | 🐛 2 | 🌐 Vue | 📅 2026-11-27 - Vue.js component for [ApexCharts](https://github.com/apexcharts/apexcharts.js) ⭐ 15,189 | 🐛 287 | 🌐 JavaScript | 📅 2026-11-27.
+* [vue-chartjs](https://github.com/apertureless/vue-chartjs) ⭐ 5,713 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-29 - Vue.js wrapper for Chart.js.
+* [vue-data-ui](https://github.com/graphieros/vue-data-ui) ⭐ 2,458 | 🐛 0 | 🌐 Vue | 📅 2026-11-28 - Vue 3 chart library with 60+ components. Official site: <https://vue-data-ui.graphieros.com/>
+* [vue-apexcharts](https://github.com/apexcharts/vue-apexcharts) ⭐ 1,338 | 🐛 2 | 🌐 Vue | 📅 2026-11-27 - Vue.js component for [ApexCharts](https://github.com/apexcharts/apexcharts.js) ⭐ 15,189 | 🐛 287 | 🌐 JavaScript | 📅 2026-11-27.
 * [vue-chartkick](https://github.com/ankane/vue-chartkick) ⭐ 745 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-24 - Create beautiful JavaScript charts with one line of Vue
 * [flowchart-vue](https://github.com/joyceworks/flowchart-vue) ⭐ 361 | 🐛 2 | 🌐 Vue | 📅 2026-11-10 - Flowchart & Flowchart designer component for Vue.js.
-* [TradeCanvas](https://github.com/bonguynvan/tradecanvas) ⭐ 104 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - Vue 3 component for trading charts: candlesticks to Renko, 111 indicators, drawing tools and live exchange feeds.
+* [TradeCanvas](https://github.com/bonguynvan/tradecanvas) ⭐ 105 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Vue 3 component for trading charts: candlesticks to Renko, 111 indicators, drawing tools and live exchange feeds.
 * [vue-speedometer](https://github.com/palerdot/vue-speedometer) ⭐ 64 | 🐛 5 | 🌐 JavaScript | 📅 2024-06-18 - Vue component for showing speedometer like gauge using d3.
 * [ZingChart-Vue](https://github.com/zingchart/zingchart-vue) ⭐ 25 | 🐛 0 | 🌐 Vue | 📅 2024-06-11 - Vue component made by ZingChart with 35+ chart types.
 * [vue-css-donut-chart](https://github.com/dumptyd/vue-css-donut-chart) - Lightweight Vue component for drawing pure CSS donut charts.
@@ -1161,11 +1161,11 @@ Tooltips / popovers
 
 *Display non-editable events in a Calendar*
 
-* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-25 - A material design event calendar. Customizable, light- and dark modes & multilingual.
+* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,615 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-25 - A material design event calendar. Customizable, light- and dark modes & multilingual.
 * [vue-simple-calendar](https://github.com/richardtallent/vue-simple-calendar) ⭐ 936 | 🐛 3 | 🌐 Vue | 📅 2026-11-19 - Flexbox-based Vue month calendar component; supports multi-day events, localization, holiday emoji, drag/drop. No dependencies.
-* [vue-functional-calendar](https://github.com/ManukMinasyan/vue-functional-calendar) ⭐ 473 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Lightweight, high performance calendar component(Date Picker, Date Range) based on Vue.
+* [vue-functional-calendar](https://github.com/ManukMinasyan/vue-functional-calendar) ⭐ 473 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - Lightweight, high performance calendar component(Date Picker, Date Range) based on Vue.
 * [vue-cal](https://github.com/antoniandre/vue-cal) ⭐ 303 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-19 - A Vue JS full calendar, no dependency, no BS. 🤘.
-* [qalendar](https://github.com/tomosterlund/qalendar) ⭐ 293 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-25 - An event calendar and datepicker for Vue 3
+* [qalendar](https://github.com/tomosterlund/qalendar) ⭐ 293 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-28 - An event calendar and datepicker for Vue 3
 * [vue-tailwind-datepicker](https://github.com/elreco/vue-tailwind-datepicker) ⭐ 247 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-16 - A Vue 3 Datepicker using Tailwind CSS 3
 * [vue-spring-calendar](https://github.com/boussadjra/vue-spring-calendar) ⭐ 42 | 🐛 11 | 🌐 JavaScript | 📅 2025-04-16 - It's a Vue based component which provides the functionality of a full-calendar that shows daily events. the [`demo`](https://boussadjra.github.io/vue-spring-calendar/).
 * [vue-calendar](https://github.com/Kodeglot/vue-calendar) ⭐ 24 | 🐛 1 | 🌐 TypeScript | 📅 2025-08-04 - A fully-featured, customizable calendar date picker component for Vue 3 with built-in Tailwind CSS support. Perfect for building scheduling applications, event calendars, and date pickers.
@@ -1176,7 +1176,7 @@ Tooltips / popovers
 * [@vue-leaflet/vue-leaflet](https://github.com/vue-leaflet/vue-leaflet) ⭐ 861 | 🐛 102 | 🌐 Vue | 📅 2024-07-10 - Vue 3 components for Leaflet (1.x) maps.
 * [vue3-openlayers](https://github.com/MelihAltintas/vue3-openlayers) ⭐ 797 | 🐛 16 | 🌐 Vue | 📅 2026-02-27 - Vue 3 components to work with OpenLayers.
 * [vue-maplibre-gl](https://github.com/razorness/vue-maplibre-gl) ⭐ 136 | 🐛 10 | 🌐 TypeScript | 📅 2026-07-30 - Vue 3.x wrapper around Maplibre GL JS library written in TS. Including style switch and frame rate control.
-* [vue-mars3d](https://github.com/marsgis/mars3d-vue-template) ⭐ 68 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Vue 2.x 3D earth visualization JS development platform.
+* [vue-mars3d](https://github.com/marsgis/mars3d-vue-template) ⭐ 68 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - Vue 2.x 3D earth visualization JS development platform.
 * [@maxel01/vue-leaflet](https://github.com/maxel01/vue-leaflet) ⭐ 56 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-16 - Vue 3 components for Leaflet (2.x) maps.
 * [map-chart](https://github.com/noeGnh/map-chart) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Vue 3 and React components for displaying dynamic data on a world, continents, countries and custom maps.
 * [mapmetrics-gl](https://github.com/MapMetrics/mapmetrics-gl) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-27 - Mapbox GL JS-compatible mapping library with built-in tiles, geocoding, routing, and search.
@@ -1198,7 +1198,7 @@ Tooltips / popovers
 
 #### Markdown
 
-* [markstream-vue](https://github.com/Simon-He95/markstream-vue) ⭐ 3,063 | 🐛 0 | 🌐 Vue | 📅 2026-11-27 - Streaming Markdown renderer for Vue 3, Nuxt, and VitePress AI chat UIs, with support for incomplete Markdown, Mermaid, KaTeX, long responses, and streaming code blocks.
+* [markstream-vue](https://github.com/Simon-He95/markstream-vue) ⭐ 3,064 | 🐛 0 | 🌐 Vue | 📅 2026-11-27 - Streaming Markdown renderer for Vue 3, Nuxt, and VitePress AI chat UIs, with support for incomplete Markdown, Mermaid, KaTeX, long responses, and streaming code blocks.
 * [@f3ve/vue-markdown-it](https://github.com/f3ve/vue-markdown-it) ⭐ 38 | 🐛 2 | 🌐 Vue | 📅 2024-10-26 - A markdown-it component for Vue3. Easy to use and fully typed.
 * [Vue Markdown](https://github.com/litingyes/vue-markdown) ⭐ 6 | 🐛 15 | 🌐 Vue | 📅 2025-12-02 - The vue component for render Markdown string, supports custom rendering of specific node types and better adapts to AI Chat Stream.
 * [markdown-design](https://github.com/ZeroOneJs/markdown-design) ⭐ 5 | 🐛 0 | 🌐 Vue | 📅 2026-03-27 - An out-of-the-box Vue 3 Markdown component with real-time rendering, featuring TOC generation, full-text search, and more.
@@ -1207,7 +1207,7 @@ Tooltips / popovers
 
 * [vue-pdf-embed](https://github.com/hrynko/vue-pdf-embed) ⭐ 1,047 | 🐛 6 | 🌐 TypeScript | 📅 2026-10-10 - PDF embed component for Vue 2 and Vue 3
 * [@tato30/vue-pdf](https://github.com/TaTo30/VuePDF) ⭐ 691 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02 - A PDF viewer for Vue 3. [Demo](https://tato30.github.io/VuePDF/)
-* [@jasy/vue](https://github.com/jasy-pdf/jasy/tree/main/packages/vue) ⭐ 112 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-28 - Author PDFs as Vue 3 components and render them straight in the browser, no headless browser required. Real layout, pagination and tables, with XRechnung and ZUGFeRD e-invoicing out of the box (Nuxt module available).
+* [@jasy/vue](https://github.com/jasy-pdf/jasy/tree/main/packages/vue) ⭐ 112 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-29 - Author PDFs as Vue 3 components and render them straight in the browser, no headless browser required. Real layout, pagination and tables, with XRechnung and ZUGFeRD e-invoicing out of the box (Nuxt module available).
 
 #### Tree
 
@@ -1217,7 +1217,7 @@ Tooltips / popovers
 #### Graph
 
 * [vue-flow](https://github.com/bcakmakoglu/vue-flow) ⚠️ Archived - Interactive, customizeabe, graph & flowchart editor for Vue3
-* [v-network-graph](https://github.com/dash14/v-network-graph) ⭐ 648 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-28 - An interactive SVG based network-graph visualization component for Vue 3.
+* [v-network-graph](https://github.com/dash14/v-network-graph) ⭐ 648 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-29 - An interactive SVG based network-graph visualization component for Vue 3.
 * [vue-skia](https://github.com/rustq/vue-skia) ⭐ 326 | 🐛 4 | 🌐 Rust | 📅 2024-09-10 - Skia based 2d graphics vue3 rendering library. It is based on Rust to implement software rasterization to perform rendering.
 * [vnodes](https://github.com/txlabs/vnodes) ⭐ 140 | 🐛 0 | 🌐 JavaScript | 📅 2024-12-14 - General purpose components to create svg interactive graphs, diagrams or node based visual tools.
 * [coya](https://github.com/AlexanderMykulych/coya) ⭐ 74 | 🐛 33 | 🌐 TypeScript | 📅 2024-08-10 - Diagram drawing library (vue3 only)
@@ -1230,23 +1230,23 @@ Tooltips / popovers
 #### QR Code
 
 * [vue-qrcode-reader](https://github.com/gruhn/vue-qrcode-reader) ⭐ 2,314 | 🐛 3 | 🌐 TypeScript | 📅 2026-07-12 - A set of Vue.js components for detecting and decoding QR codes.
-* [qrcode.vue](https://github.com/scopewu/qrcode.vue) ⭐ 827 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - A Vue.js component to generate qrcode. Supports both Vue 2 and Vue 3.
+* [qrcode.vue](https://github.com/scopewu/qrcode.vue) ⭐ 828 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - A Vue.js component to generate qrcode. Supports both Vue 2 and Vue 3.
 * [vue3-qr-reader](https://github.com/HJ29/vue3-qr-reader) ⭐ 90 | 🐛 14 | 🌐 Vue | 📅 2024-03-04 - A Vue 3 QR reader component. Refactor vue-qrcode-reader for vue 3 compatibility.
 
 #### Search
 
-* [reactivesearch-vue](https://github.com/appbaseio/reactivesearch) ⭐ 4,923 | 🐛 194 | 🌐 JavaScript | 📅 2026-11-21 - UI components for building data-driven apps with Elasticsearch
+* [reactivesearch-vue](https://github.com/appbaseio/reactivesearch) ⭐ 4,922 | 🐛 194 | 🌐 JavaScript | 📅 2026-11-21 - UI components for building data-driven apps with Elasticsearch
 * [vue-search-input](https://github.com/kouts/vue-search-input) ⭐ 37 | 🐛 1 | 🌐 Vue | 📅 2026-03-13 - A Vue 3 search input component, inspired by the global search input of Storybook and GitHub.
 
 #### Miscellaneous
 
-* [tsParticles](https://github.com/matteobruni/tsparticles) ⭐ 9,136 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-27 - A lightweight Javascript library to easily create highly configurable and interactive particle animations
+* [tsParticles](https://github.com/matteobruni/tsparticles) ⭐ 9,137 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-27 - A lightweight Javascript library to easily create highly configurable and interactive particle animations
 * [vue-advanced-chat](https://github.com/antoine92190/vue-advanced-chat) ⭐ 2,085 | 🐛 92 | 🌐 TypeScript | 📅 2026-09-10 - Feature-rich and fully customizable chat rooms component. Support files, images, videos, audio, emojis, customised actions, etc.
 * [vue-kanban](https://github.com/BrockReece/vue-kanban) ⭐ 824 | 🐛 29 | 🌐 JavaScript | 📅 2026-04-14 - A flexible drag and drop kanban board component
 * [vue-command](https://github.com/ndabAP/vue-command) ⭐ 394 | 🐛 19 | 🌐 Vue | 📅 2026-03-16 - A fully working Vue.js terminal emulator
 * [v-offline](https://github.com/vinayakkulkarni/v-offline) ⭐ 379 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - Simple, tiny and easy to use detection of offline & online events for your Vue app (less than 390b minified)
 * [vue-web-terminal](https://github.com/tzfun/vue-web-terminal) ⭐ 353 | 🐛 0 | 🌐 Vue | 📅 2026-03-25 - 💻 A feature-rich and powerful web terminal plugin for vue2 & vue3.(功能强大的网页命令行终端插件)
-* [vue-word-highlighter](https://github.com/kawamataryo/vue-word-highlighter) ⭐ 339 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-28 - The word highlighter library for Vue 2 and Vue 3.
+* [vue-word-highlighter](https://github.com/kawamataryo/vue-word-highlighter) ⭐ 339 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-29 - The word highlighter library for Vue 2 and Vue 3.
 * [vue3-emoji-picker](https://github.com/delowardev/vue3-emoji-picker) ⭐ 241 | 🐛 5 | 🌐 Vue | 📅 2026-11-10 - Simple and Powerful Emoji Picker for Vue3.
 * [vue-fixed-header](https://github.com/potato4d/vue-fixed-header) ⭐ 167 | 🐛 20 | 🌐 Vue | 📅 2026-11-26 - Simple and cross-browser friendly fixed header component for Vue.js written by TypeScript.
 * [vue-image-zoomer](https://github.com/samjonesigd/vue-image-zoomer) ⭐ 116 | 🐛 0 | 🌐 Vue | 📅 2026-10-09 - image zoom component for Vue.js 2 & 3, that also works on touch devices.
@@ -1265,7 +1265,7 @@ Tooltips / popovers
 
 #### Tabs
 
-* [vue-lumino](https://github.com/tupilabs/vue-lumino) ⭐ 99 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-28 - A component to use Vue.js with Jupyter Lumino (PhosphorJS), integrating DOM & VDOM through event listeners and Vue reactivity system.
+* [vue-lumino](https://github.com/tupilabs/vue-lumino) ⭐ 99 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29 - A component to use Vue.js with Jupyter Lumino (PhosphorJS), integrating DOM & VDOM through event listeners and Vue reactivity system.
 * [vue3-tabor](https://github.com/daylenjeez/vue3-tabor) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-07 - A versatile Vue 3 tabs component with rich API, supporting keep-alive and iframe integration.
 
 #### Form
@@ -1279,12 +1279,12 @@ Tooltips / popovers
 ##### Picker
 
 * [vue-scroll-picker](https://github.com/wan2land/vue-scroll-picker) ⭐ 296 | 🐛 7 | 🌐 Vue | 📅 2026-11-27 - A scroll picker component for Vue 2.x. Support all gestures of mouse(also wheel) and touch.
-* [vue-smooth-picker](https://github.com/hiyali/vue-smooth-picker) ⭐ 221 | 🐛 2 | 🌐 Vue | 📅 2025-02-04 - A SmoothPicker for Vue 3 (like native datetime picker of iOS)
+* [vue-smooth-picker](https://github.com/hiyali/vue-smooth-picker) ⭐ 220 | 🐛 2 | 🌐 Vue | 📅 2025-02-04 - A SmoothPicker for Vue 3 (like native datetime picker of iOS)
 * [vue-roller-picker](https://github.com/keiwen/vue-roller-picker) ⭐ 0 | 🐛 0 | 🌐 Vue | 📅 2025-01-18 - Roll-designed selector component for vue3
 
 ##### Generator
 
-* [form-create](https://github.com/xaboy/form-create) ⭐ 7,124 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-03 - Form builder with dynamic rendering, data collection, validation, and submission capabilities, supporting json data
+* [form-create](https://github.com/xaboy/form-create) ⭐ 7,123 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-03 - Form builder with dynamic rendering, data collection, validation, and submission capabilities, supporting json data
 * [Everright-formEditor](https://github.com/Liberty-liu/Everright-formEditor) ⭐ 513 | 🐛 8 | 🌐 JavaScript | 📅 2024-04-22 - A visual drag-and-drop low-code form editor
 * [vue3-otp-input](https://github.com/ejirocodes/vue3-otp-input) ⭐ 124 | 🐛 6 | 🌐 Vue | 📅 2025-10-06 - A fully customizable, OTP (one-time-password) input component built with Vue 3.x and Vue Composition API.
 * [Vueform](https://vueform.com) - (probably) the most comprehensive form builder for Vue.js [Online Demo](https://vueform.com/examples)
@@ -1315,7 +1315,7 @@ Tooltips / popovers
 
 * [vuedraggable-plus](https://github.com/Alfred-Skyblue/vue-draggable-plus) ⭐ 4,009 | 🐛 107 | 🌐 Vue | 📅 2026-03-13 - Vue component allowing drag-and-drop sorting module, support Vue>=v3 or Vue>=2.7. Based on Sortable.js.
 * [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ⭐ 3,583 | 🐛 132 | 🌐 Vue | 📅 2024-07-30 - Vue2 component for draggable and resizable elements.
-* [vue3-dnd](https://github.com/hcg1023/vue3-dnd) ⭐ 712 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28 - React DnD in Composition API implementation, Use the Composition API for sortable and free draggable, Supported Vue2, Vue3.
+* [vue3-dnd](https://github.com/hcg1023/vue3-dnd) ⭐ 712 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-29 - React DnD in Composition API implementation, Use the Composition API for sortable and free draggable, Supported Vue2, Vue3.
 * [vue-fluid-dnd](https://github.com/carlosjorger/vue-fluid-dnd) ⭐ 518 | 🐛 4 | 🌐 TypeScript | 📅 2025-11-30 - A Vue 3 drag and drop, sortable, dependency-free library with cool animations, a easy to use api using vue composables.
 * [sortablejs-vue3](https://github.com/MaxLeiter/sortablejs-vue3) ⭐ 416 | 🐛 39 | 🌐 Vue | 📅 2026-02-13 - A Vue 3 component acting as a thin wrapper around SortableJS
 * [Vue DnD Kit](https://github.com/zizigy/vue-dnd-kit) ⭐ 262 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - A lightweight, performant drag and drop toolkit for Vue 3 with composable API, keyboard navigation, accessibility support, and advanced customization options. Supports any cases, and touch devices. Inspired by React DnD Kit
@@ -1349,7 +1349,7 @@ Tooltips / popovers
 
 ##### Rich Text Editing
 
-* [tiptap](https://github.com/heyscrumpy/tiptap) ⭐ 39,158 | 🐛 962 | 🌐 TypeScript | 📅 2026-11-27 - A renderless and extendable rich-text editor for Vue.js
+* [tiptap](https://github.com/heyscrumpy/tiptap) ⭐ 39,166 | 🐛 965 | 🌐 TypeScript | 📅 2026-11-28 - A renderless and extendable rich-text editor for Vue.js
 * [ckeditor5-vue](https://github.com/ckeditor/ckeditor5-vue) ⭐ 385 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-16 - An official CKEditor 5 rich text editor component for Vue.js.
 * [vue-trix](https://github.com/hanhdt/vue-trix) ⭐ 252 | 🐛 48 | 🌐 Vue | 📅 2026-01-04 - Simple and lightweight Trix rich-text editor for Vue.js
 * [vue-quilly](https://github.com/alekswebnet/vue-quilly) ⭐ 118 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-16 - 🪶 Tiny Vue 3 component, that helps to create Quill v2 based WYSIWYG editors.
@@ -1381,7 +1381,7 @@ Tooltips / popovers
 
 ##### Miscellaneous
 
-* [File Viewer](https://github.com/flyfish-dev/file-viewer) ⭐ 3,109 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Vue 3 file-preview component with lazy renderer presets covering 275 registered extensions, including experimental formats, across Office, PDF, CAD, 3D models, and archives.
+* [File Viewer](https://github.com/flyfish-dev/file-viewer) ⭐ 3,121 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Vue 3 file-preview component with lazy renderer presets covering 275 registered extensions, including experimental formats, across Office, PDF, CAD, 3D models, and archives.
 * [vue-diagrams](https://github.com/gwenaelp/vue-diagrams) ⭐ 298 | 🐛 21 | 🌐 Vue | 📅 2026-01-28 - Diagram component for vue.js, inspired by react-diagrams
 * [vue-poll](https://github.com/ppietris/vue-poll) ⭐ 133 | 🐛 1 | 🌐 Vue | 📅 2024-10-22 - A Vue.js component for voting
 * [vue-simple-password-meter](https://github.com/miladd3/vue-simple-password-meter) ⭐ 103 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-29 - Lightweight password strength meter with no dependency
@@ -1399,7 +1399,7 @@ Tooltips / popovers
 
 * [vue-konva](https://github.com/rafaesc/vue-konva) ⭐ 1,362 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-04 - Vue & Canvas - JavaScript library for drawing complex canvas graphics using Vue.
 * [vue3-signature](https://github.com/WangShayne/vue3-signature) ⭐ 130 | 🐛 0 | 🌐 Vue | 📅 2026-09-06 - A electronic signature component for Vue 3
-* [kritzel](https://github.com/kasual1/kritzel) ⭐ 8 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-27 - Infinite canvas component library for Vue.
+* [kritzel](https://github.com/kasual1/kritzel) ⭐ 8 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-29 - Infinite canvas component library for Vue.
 
 #### Link Preview
 
@@ -1425,13 +1425,13 @@ Tooltips / popovers
 
 #### Form
 
-* [FormKit](https://github.com/formkit/formkit) ⭐ 4,786 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-24 - Vue 3 form development. 10x faster. Form inputs, validation, submission, error handling, generation, accessibility, theming, and more.
+* [FormKit](https://github.com/formkit/formkit) ⭐ 4,785 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-24 - Vue 3 form development. 10x faster. Form inputs, validation, submission, error handling, generation, accessibility, theming, and more.
 * [Form Builder](https://github.com/laravel-enso/formbuilder) ⭐ 123 | 🐛 0 | 🌐 PHP | 📅 2026-09-11 - Json template based form builder, based on Vue and Laravel.
 * [VueFormify](https://github.com/mateenagy/vue-formify) ⭐ 63 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Build powerful, type-safe forms in Vue 3.
 * [Vorm](https://github.com/Flo0806/vorm) ⚠️ Archived - A dynamic, schema-driven and fully validated form engine for Vue 3 with zero dependencies and full slot control.
 * [vrf](https://github.com/dimailn/vrf) ⭐ 11 | 🐛 21 | 🌐 CoffeeScript | 📅 2026-10-13 - Declarative scalable ui-agnostic markup-based Vue forms.
 * [piying-view](https://github.com/piying-org/piying-view) ⭐ 11 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-03 - Frontend Form Solution; strongly typed; Vue 3
-* [Formhaus](https://github.com/formhaus-dev/formhaus) ⭐ 8 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-27 - Forms from one JSON definition for Vue and React.
+* [Formhaus](https://github.com/formhaus-dev/formhaus) ⭐ 8 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - Forms from one JSON definition for Vue and React.
 * [tracked-instance](https://github.com/rudnik275/tracked-instance) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-18 - Build large forms and track all changes.
 * [jsonschema-editor](https://github.com/eumicro/jsonschema-editor) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-10 - JSON Schema and UI Schema form editor for Vue 3, with fillable forms, nested structures, and oneOf type selection.
 * [vue-autofocus-directive](https://github.com/Botre/vue-autofocus-directive) - Vue autofocus directive.
@@ -1442,7 +1442,7 @@ Tooltips / popovers
 
 * [vee-validate](https://github.com/logaretm/vee-validate) ⭐ 11,256 | 🐛 178 | 🌐 TypeScript | 📅 2026-03-04 - Simple Vue.js input validation plugin.
 * [vuelidate](https://github.com/monterail/vuelidate) ⭐ 6,858 | 🐛 213 | 🌐 JavaScript | 📅 2025-06-10 - Simple, lightweight model-based validation for Vue.js.
-* [vest](https://github.com/ealush/vest) ⭐ 2,667 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-28 - 🦺 Declarative form validation framework inspired by unit testing.
+* [vest](https://github.com/ealush/vest) ⭐ 2,667 | 🐛 76 | 🌐 TypeScript | 📅 2026-11-29 - 🦺 Declarative form validation framework inspired by unit testing.
 * [vorms](https://github.com/Mini-ghost/vorms) ⭐ 718 | 🐛 16 | 🌐 TypeScript | 📅 2024-11-02 - Vue Form Validate with Composition API.
 * [regle](https://github.com/victorgarciaesgi/regle) ⭐ 517 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-25 - ✅ Headless form validation library for Vue.js.
 * [FormVuelar](https://github.com/janiskelemen/formvuelar) ⭐ 296 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-31 - Vue form components with server-side validation in mind
@@ -1469,9 +1469,9 @@ Tooltips / popovers
 
 #### Routing
 
-* [vue-router](https://github.com/vuejs/vue-router) ⭐ 18,851 | 🐛 124 | 🌐 JavaScript | 📅 2026-04-14 - The official router for Vue.js.
+* [vue-router](https://github.com/vuejs/vue-router) ⭐ 18,850 | 🐛 124 | 🌐 JavaScript | 📅 2026-04-14 - The official router for Vue.js.
 * [unplugin-vue-router](https://github.com/posva/unplugin-vue-router) ⚠️ Archived - Next Generation file based typed routing for Vue Router.
-* [kitbag/router](https://github.com/kitbagjs/router) ⭐ 254 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-27 - A type safe router for vuejs
+* [kitbag/router](https://github.com/kitbagjs/router) ⭐ 254 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-29 - A type safe router for vuejs
 * [v-route-generate](https://github.com/weiquanju/v-route-generate) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2024-12-25 - A tool to generate routes for vue-router 4.x.
 * [vite-plugin-vue-middleware](https://github.com/awdr74100/vite-plugin-vue-middleware) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-03 - File-based navigation guards for Vue Router
 * [vue-router-citadel](https://github.com/Kassaila/vue-router-citadel) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - A middleware-driven navigation control system for Vue Router.
@@ -1496,11 +1496,11 @@ Tooltips / popovers
 
 #### Animation
 
-* [@formkit/auto-animate](https://github.com/formkit/auto-animate) ⭐ 13,973 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-24 Add motion to your apps with a single line of code
+* [@formkit/auto-animate](https://github.com/formkit/auto-animate) ⭐ 13,982 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-24 Add motion to your apps with a single line of code
 * [vue-kinesis](https://github.com/Aminerman/vue-kinesis) ⭐ 1,498 | 🐛 24 | 🌐 JavaScript | 📅 2026-10-06 A set of components to create interactive animations
 * [vue-animate](https://github.com/asika32764/vue-animate) ⭐ 1,352 | 🐛 3 | 🌐 CSS | 📅 2025-02-24 - A Vue.js port of Animate.css. For use with Vue's built-in transitions.
-* [ssgoi](https://github.com/meursyphus/ssgoi) ⭐ 1,018 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-16 - Native app-like page transitions with spring physics, 60fps on mobile, SSR-ready, and all modern browser support
-* [@lottiefiles/dotlottie-vue](https://github.com/LottieFiles/dotlottie-web) ⭐ 965 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-27 Official LottieFiles Vue component supporting the .lottie format (75% smaller files); convert and preview with [IconKing](https://iconking.net)
+* [ssgoi](https://github.com/meursyphus/ssgoi) ⭐ 1,019 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-16 - Native app-like page transitions with spring physics, 60fps on mobile, SSR-ready, and all modern browser support
+* [@lottiefiles/dotlottie-vue](https://github.com/LottieFiles/dotlottie-web) ⭐ 965 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29 Official LottieFiles Vue component supporting the .lottie format (75% smaller files); convert and preview with [IconKing](https://iconking.net)
 * [vue3-lottie](https://github.com/megasanjay/vue3-lottie) ⭐ 427 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-16 A component for importing and displaying Lottie animations in Vue 3
 * [@morev/vue-transitions](https://github.com/morevm/vue-transitions) ⭐ 223 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-28 Transitions library for Vue 2 and 3 with no CSS needed
 * [vue-slide-up-down](https://github.com/danieldiekmeier/vue-slide-up-down) ⭐ 202 | 🐛 2 | 🌐 JavaScript | 📅 2024-12-14 Like jQuery's `slideUp` / `slideDown`, but for Vue!
@@ -1513,7 +1513,7 @@ Tooltips / popovers
 
 *Manage meta information in the document head*
 
-* [Unhead](https://github.com/unjs/unhead) ⭐ 1,313 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-28
+* [Unhead](https://github.com/unjs/unhead) ⭐ 1,313 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-29
 
 #### Portal
 
@@ -1525,7 +1525,7 @@ Tooltips / popovers
 #### SVG
 
 * [vue-svgicon](https://github.com/MMF-FE/vue-svgicon) ⭐ 911 | 🐛 12 | 🌐 TypeScript | 📅 2024-02-21 - A tool to create svg icon components. (vue 2.x).
-* [vue-inline-svg](https://github.com/shrpne/vue-inline-svg) ⭐ 188 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-05 - Vue component loads an SVG source dynamically and inline `<svg>` so you can manipulate the style of it with CSS or JS. (vue 2.x, vue 3.x)
+* [vue-inline-svg](https://github.com/shrpne/vue-inline-svg) ⭐ 189 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-05 - Vue component loads an SVG source dynamically and inline `<svg>` so you can manipulate the style of it with CSS or JS. (vue 2.x, vue 3.x)
 * [lucide-motion-vue](https://github.com/respeak-io/lucide-motion-vue) ⭐ 58 | 🐛 2 | 🌐 Vue | 📅 2026-08-25 - 516 animated Lucide icons for Vue 3 with ergonomic hover/tap/viewport triggers and a composable `<AnimateIcon>` wrapper. Tree-shakable, one chunk per icon, TypeScript-first. (vue 3.x)
 * [tronche](https://github.com/rootasjey/tronche) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-26 - Generate unique SVG avatars from any username and color palette. 6 visual styles, Vue/Nuxt/React components and REST API.
 * [GeoIcons](https://geoicons.io) - Geographic map icons for every country, territory, and world region, as tree-shakable Vue 3 components.
@@ -1551,7 +1551,7 @@ Tooltips / popovers
 
 *Utilities not directly related to the UI*
 
-* [vueuse](https://github.com/vueuse/vueuse) ⭐ 22,406 | 🐛 414 | 🌐 TypeScript | 📅 2026-11-23 - Collection of essential Vue Composition API utils works for Vue 2.x and 3.x.
+* [vueuse](https://github.com/vueuse/vueuse) ⭐ 22,405 | 🐛 414 | 🌐 TypeScript | 📅 2026-11-23 - Collection of essential Vue Composition API utils works for Vue 2.x and 3.x.
 * [unplugin-vue-components](https://github.com/unplugin/unplugin-vue-components) ⭐ 4,291 | 🐛 146 | 🌐 TypeScript | 📅 2026-05-20 - 📲 On-demand components auto importing for Vue.
 * [unplugin-auto-import](https://github.com/unplugin/unplugin-auto-import) ⭐ 3,793 | 🐛 72 | 🌐 TypeScript | 📅 2026-08-03 - Auto import Vue APIs on-demand for Vite, Webpack and Rollup.
 * [vue-concurrency](https://github.com/MartinMalinda/vue-concurrency) ⭐ 363 | 🐛 32 | 🌐 TypeScript | 📅 2026-01-22 - library for encapsulating asynchronous operations and managing concurrency for Vue and Composition API.
@@ -1566,7 +1566,7 @@ Tooltips / popovers
 
 *Retrieve data over HTTP*
 
-* [tanstack-query](https://github.com/tanstack/query) ⭐ 50,688 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-28 - Powerful asynchronous state management.
+* [tanstack-query](https://github.com/tanstack/query) ⭐ 50,709 | 🐛 139 | 🌐 TypeScript | 📅 2026-11-28 - Powerful asynchronous state management.
 * [swrv](https://github.com/Kong/swrv) ⭐ 2,279 | 🐛 41 | 🌐 TypeScript | 📅 2026-11-27 - Stale-while-revalidate data fetching for Vue.
 * [vue-api-query](https://github.com/robsontenorio/vue-api-query) ⭐ 1,655 | 🐛 12 | 🌐 JavaScript | 📅 2025-03-28 - Elegant and simple way to build requests for REST API.
 * [vue-request](https://github.com/Attojs/vue-request) ⭐ 1,388 | 🐛 44 | 🌐 TypeScript | 📅 2025-03-14 - ⚡️ Vue 3 Composable for data fetching, supports SWR, polling, error retry, cache request, pagination, and other cool features.
@@ -1578,10 +1578,10 @@ Tooltips / popovers
 *Internationalization / L10n / localization / translation*
 
 * [vscode-vue-i18n-ally](https://github.com/antfu/vue-i18n-ally) ⭐ 4,901 | 🐛 474 | 🌐 TypeScript | 📅 2024-12-13 - VSCode extension for better Vue-i18n experiences.
-* [intlify/vue-i18n-next](https://github.com/intlify/vue-i18n-next) ⭐ 2,721 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-28 - Vue I18n for Vue 3.
-* [vue-intlayer](https://github.com/aymericzip/intlayer) ⭐ 867 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-28 - Intlayer i18n solution for vue 3.
+* [intlify/vue-i18n-next](https://github.com/intlify/vue-i18n-next) ⭐ 2,721 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-29 - Vue I18n for Vue 3.
+* [vue-intlayer](https://github.com/aymericzip/intlayer) ⭐ 868 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28 - Intlayer i18n solution for vue 3.
 * [v-google-translate](https://github.com/i7eo/v-google-translate) ⭐ 303 | 🐛 20 | 🌐 TypeScript | 📅 2025-01-20 - A component that use google translate to internationalize your Vue.js app.
-* [fluent-vue](https://github.com/Demivan/fluent-vue) ⭐ 282 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-27 - Internationalization plugin for Vue.js (2 and 3). Vue.js integration for Fluent.js - JavaScript implementation of Project Fluent
+* [fluent-vue](https://github.com/Demivan/fluent-vue) ⭐ 282 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 - Internationalization plugin for Vue.js (2 and 3). Vue.js integration for Fluent.js - JavaScript implementation of Project Fluent
 * [tolgee/vue](https://github.com/tolgee/tolgee-js/tree/main/packages/vue) ⭐ 261 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-27 - Web-based localization tool enabling users to translate directly in the Vue 3 app they develop.
 * [@i18n-micro/vue](https://github.com/s00d/nuxt-i18n-micro/tree/main/packages/vue) ⭐ 255 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20 - Lightweight Vue 3 i18n bindings with strategy-based routing; part of the i18n-micro ecosystem.
 * [vue-next-i18n](https://github.com/Aaronlamz/vue-next-i18n) ⭐ 17 | 🐛 1 | 🌐 TypeScript | 📅 2024-04-09 - A lightweight internationalization plugin for Vue 3.
@@ -1598,7 +1598,7 @@ Tooltips / popovers
 
 #### State Management
 
-* [pinia](https://github.com/posva/pinia) ⭐ 14,777 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-28 - 🍍 Intuitive, type safe, light and flexible Store for Vue using the composition api with DevTools support.
+* [pinia](https://github.com/posva/pinia) ⭐ 14,776 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-29 - 🍍 Intuitive, type safe, light and flexible Store for Vue using the composition api with DevTools support.
 * [effector](https://github.com/zerobias/effector) ⭐ 4,852 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-26 — Fast and powerful reactive state manager. Effector lets you write simple, fast and type safe code and manage reactive state with ease.
 * [harlem](https://github.com/andrewcourtice/harlem) ⭐ 513 | 🐛 7 | 🌐 TypeScript | 📅 2024-06-03 - Simple, unopinionated, lightweight and extensible state management for Vue 3
 * [exome](https://github.com/Marcisbee/exome) ⭐ 282 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-16 - Simple proxy based state manager for deeply nested states.
@@ -1637,7 +1637,7 @@ Tooltips / popovers
 
 *Improve readability of code*
 
-* [eslint-plugin-vue](https://github.com/vuejs/eslint-plugin-vue) ⭐ 4,586 | 🐛 187 | 🌐 TypeScript | 📅 2026-11-28 - Eslint plugin for Vue.js projects.
+* [eslint-plugin-vue](https://github.com/vuejs/eslint-plugin-vue) ⭐ 4,586 | 🐛 189 | 🌐 TypeScript | 📅 2026-11-28 - Eslint plugin for Vue.js projects.
 * [vue-types](https://github.com/dwightjack/vue-types) ⭐ 583 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-18 - Vue Prop Types definitions.
 * [vue-ts-types](https://github.com/FloEdelmann/vue-ts-types) ⭐ 13 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-27 - Lightweight TypeScript-first Vue prop type definitions.
 
@@ -1681,12 +1681,12 @@ Payment utilities.
 
 *Integrate with services or other frameworks*
 
-* [vuefire](https://github.com/vuejs/vuefire) ⭐ 3,900 | 🐛 51 | 🌐 TypeScript | 📅 2026-04-15 - Official Firebase bindings for Vue.js
+* [vuefire](https://github.com/vuejs/vuefire) ⭐ 3,899 | 🐛 51 | 🌐 TypeScript | 📅 2026-04-15 - Official Firebase bindings for Vue.js
 * [vue-recaptcha](https://github.com/DanSnow/vue-recaptcha) ⭐ 898 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-28 - Google reCAPTCHA component for Vue.js
 * [vue-tg](https://github.com/deptyped/vue-telegram) ⭐ 282 | 🐛 16 | 🌐 TypeScript | 📅 2026-03-03 - Telegram Web Apps integration for Vue 3.
 * [vue-postgrest](https://github.com/technowledgy/vue-postgrest) ⭐ 91 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-28 - Vue.js integration for postgREST: flexible, powerful and easy to use.
 * [vue-tweet](https://github.com/DannyFeliz/vue-tweet) ⭐ 45 | 🐛 2 | 🌐 Vue | 📅 2026-07-13 - Vue 3 component that let you embed tweets in your App by only giving the tweet id
-* [@agentskit/vue](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-28 - Vue 3 composable and headless chat components for building AI agents, with streaming, tools, memory and RAG.
+* [@agentskit/vue](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-29 - Vue 3 composable and headless chat components for building AI agents, with streaming, tools, memory and RAG.
 * [recaptcha-vue](https://github.com/Souhailmakni/recaptcha-vue) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-25 - Google reCAPTCHA v2 and v3 (score-based) via a single version prop, with v-model support, TypeScript and zero dependencies.
 * [@rollgate/sdk-vue](https://github.com/rollgate/sdks/tree/main/packages/sdk-vue) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-04 - Vue 3 feature flag SDK with composables, gradual rollouts, A/B testing and real-time updates. Backend: [Rollgate](https://rollgate.io)
 
@@ -1703,7 +1703,7 @@ Payment utilities.
 * [Bit](https://github.com/teambit/bit) ⭐ 18,506 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-24 - Manage and reuse `vue` components between projects. Easily isolate and share components from any project without changing its source code, organize curated collections and install in different projects.
 * [PocketMocker](https://github.com/tianchangNorth/pocket-mocker) ⭐ 523 | 🐛 3 | 🌐 TypeScript | 📅 2026-06-11 - Visual, browser-based HTTP mocking tool for front-end apps. Intercepts fetch/XHR, supports SmartMock rules, delay/error simulation and works great when developing Vue apps.
 * [Vue Mess Detector](https://github.com/rrd108/vue-mess-detector) ⭐ 364 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-28 - A static code analysis tool for 👉 detecting code smells and best practice violations in Vue.js and Nuxt.js projects
-* [Roundtable](https://github.com/askbudi/roundtable) ⭐ 129 | 🐛 7 | 🌐 Python | 📅 2025-10-06 - Zero-configuration MCP server that unifies multiple AI assistants (Claude Code, Cursor, GPT-4, etc.) into a single development workflow for Vue.js projects.
+* [Roundtable](https://github.com/askbudi/roundtable) ⭐ 130 | 🐛 7 | 🌐 Python | 📅 2025-10-06 - Zero-configuration MCP server that unifies multiple AI assistants (Claude Code, Cursor, GPT-4, etc.) into a single development workflow for Vue.js projects.
 * [Vue Log Arsenal](https://github.com/MvdZon/Vue3-log-arsenal) ⭐ 37 | 🐛 0 | 🌐 JavaScript | 📅 2025-08-13 - Lightweight Vue 3 plugin providing logging directives for easier debugging
 * [Poveste](https://github.com/poveste-dev/poveste) ⭐ 8 | 🐛 121 | 🌐 TypeScript | 📅 2026-11-25 - Interactive component playgrounds powered by Vite. A drop-in fork of histoire, with Vue 3 and Nuxt support.
 * [Storybook](https://storybook.js.org) - The UI Development Environment. works with v3.2+ later.
@@ -1713,7 +1713,7 @@ Payment utilities.
 
 *Inspecting & debugging*
 
-* [vite-plugin-vue-inspector](https://github.com/webfansplz/vite-plugin-vue-inspector) ⭐ 809 | 🐛 46 | 🌐 TypeScript | 📅 2026-06-08 - jump to editor source code while click the element of browser automatically.
+* [vite-plugin-vue-inspector](https://github.com/webfansplz/vite-plugin-vue-inspector) ⭐ 810 | 🐛 46 | 🌐 TypeScript | 📅 2026-06-08 - jump to editor source code while click the element of browser automatically.
 * [vue-flow-vis](https://github.com/MiloradFilipovic/vue-flow-vis) ⭐ 66 | 🐛 4 | 🌐 TypeScript | 📅 2025-10-15 - real-time monitoring of component renders and reactive dependency tracking
 * [vue-why-render](https://github.com/dadashi44/vue-why-render) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - shows why Vue 3 components re-render: highlights renders on the page and names the cause (props, state, Pinia stores, route changes, computeds), with a panel and a Nuxt module.
 
@@ -1732,7 +1732,7 @@ Payment utilities.
 
 #### Test
 
-* [vitest](https://github.com/vitest-dev/vitest) ⭐ 17,513 | 🐛 408 | 🌐 TypeScript | 📅 2026-11-27 - Next generation testing framework powered by Vite.
+* [vitest](https://github.com/vitest-dev/vitest) ⭐ 17,539 | 🐛 413 | 🌐 TypeScript | 📅 2026-11-27 - Next generation testing framework powered by Vite.
 * [Vue Testing Library](https://github.com/testing-library/vue-testing-library) ⭐ 1,117 | 🐛 39 | 🌐 JavaScript | 📅 2024-05-29 - Simple and complete testing utilities that encourage good testing practices. Based on DOM Testing Library and built upon the official Vue Test Utils.
 * [jest-serializer-vue-tjw](https://github.com/tjw-lint/vue3-snapshot-serializer) ⭐ 16 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-23 - Improved formatting of Jest Snapshots
 * [vue-hubble](https://github.com/crishellco/vue-hubble) ⚠️ Archived - A better way to select elements for UI testing in Vue.
@@ -1747,12 +1747,12 @@ Payment utilities.
 
 ##### Visual Studio Code
 
-* [Vue Language Tools (Volar)](https://github.com/vuejs/language-tools) ⭐ 6,756 | 🐛 101 | 🌐 TypeScript | 📅 2026-11-21 - ⚡The Fastest Vue Language Support Extension
+* [Vue Language Tools (Volar)](https://github.com/vuejs/language-tools) ⭐ 6,757 | 🐛 91 | 🌐 TypeScript | 📅 2026-11-29 - ⚡The Fastest Vue Language Support Extension
 * [Vue VSCode Snippets](https://github.com/sdras/vue-vscode-snippets) ⭐ 1,333 | 🐛 28 | 🌐 JavaScript | 📅 2024-11-19 - Snippets that will supercharge your Vue workflow.
 
 ##### Intellij
 
-* [Vue.js support for WebStorm](https://github.com/JetBrains/intellij-plugins/tree/master/vuejs) ⭐ 2,279 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-28, IntelliJ IDEA, PhpStorm, PyCharm & RubyMine – official Vue.js support by JetBrains
+* [Vue.js support for WebStorm](https://github.com/JetBrains/intellij-plugins/tree/master/vuejs) ⭐ 2,279 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-29, IntelliJ IDEA, PhpStorm, PyCharm & RubyMine – official Vue.js support by JetBrains
 
 ##### Emacs
 
@@ -1760,11 +1760,11 @@ Payment utilities.
 
 *Scaffold / boilerplate / seed / starter kits / stack ensemble / Yeoman generator*
 
-* [Vite](https://github.com/vitejs/vite) ⭐ 84,169 | 🐛 836 | 🌐 TypeScript | 📅 2026-11-27 - Next generation frontend tooling. It's fast!
+* [Vite](https://github.com/vitejs/vite) ⭐ 84,194 | 🐛 837 | 🌐 TypeScript | 📅 2026-11-27 - Next generation frontend tooling. It's fast!
 * [vue-enterprise-boilerplate](https://github.com/bencodezen/vue-enterprise-boilerplate) ⭐ 7,762 | 🐛 7 | 🌐 SCSS | 📅 2026-01-26 - An ever-evolving, very opinionated architecture and dev environment for new Vue SPA projects using Vue CLI 3.
-* [Extension.js](https://github.com/extension-js/extension.js) ⭐ 5,227 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 - Build cross-browser extensions with Vue, no config, one manifest for Chrome, Edge, Firefox and Safari.
-* [Create Vue](https://github.com/vuejs/create-vue) ⭐ 4,412 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-27
-* [vuesion](https://github.com/vuesion/vuesion) ⭐ 2,869 | 🐛 0 | 🌐 Vue | 📅 2026-10-23 - Vuesion is a boilerplate that helps product teams build faster than ever with fewer headaches and modern best practices across engineering & design.
+* [Extension.js](https://github.com/extension-js/extension.js) ⭐ 5,228 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - Build cross-browser extensions with Vue, no config, one manifest for Chrome, Edge, Firefox and Safari.
+* [Create Vue](https://github.com/vuejs/create-vue) ⭐ 4,412 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-27
+* [vuesion](https://github.com/vuesion/vuesion) ⭐ 2,868 | 🐛 0 | 🌐 Vue | 📅 2026-10-23 - Vuesion is a boilerplate that helps product teams build faster than ever with fewer headaches and modern best practices across engineering & design.
 * [Mevn-CLI](https://github.com/madlabsinc/mevn-cli) ⭐ 833 | 🐛 15 | 🌐 JavaScript | 📅 2026-10-31 - Light speed setup for MEVN stack based apps.
 * [mevn-boilerplate](https://github.com/mustafacagri/mevn-boilerplate) ⭐ 244 | 🐛 4 | 🌐 Vue | 📅 2024-09-17 - ⭐️ the most comprehensive mevn stack boilerplate. ⭐️ mongodb - express - vue 3 (admin dashboard) - nodejs - nuxt 3 (client) boilerplate (pinia, tiptap, slug, vuetify and vuexy and more...) 🎉
 * [Vue3-SPA-starter-template](https://github.com/M-Media-Group/Vue3-SPA-starter-template) ⭐ 71 | 🐛 0 | 🌐 TypeScript | 📅 2025-05-22 - A starter kit with Router, Pinia, i18n, Stripe, Event Bus, SEO meta and schema tag handling, and more.
@@ -1783,7 +1783,7 @@ Payment utilities.
 
 #### Desktop
 
-* [electron-vite-vue](https://github.com/electron-vite/electron-vite-vue) ⭐ 4,891 | 🐛 5 | 🌐 TypeScript | 📅 2026-09-01 - Really simple Electron + Vite + Vue boilerplate.
+* [electron-vite-vue](https://github.com/electron-vite/electron-vite-vue) ⭐ 4,890 | 🐛 5 | 🌐 TypeScript | 📅 2026-09-01 - Really simple Electron + Vite + Vue boilerplate.
 * [electron-vite-template](https://github.com/umbrella22/electron-vite-template) ⭐ 515 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-10 - A modern desktop application project template with Vue 3, Vite & Electron. **It's fast!**
 * [Vutron](https://github.com/jooy2/vutron) ⭐ 331 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-26 - Quick start templates for Vite + Electron + Vue 3 + Vuetify + TypeScript.
 * [OxideDock](https://github.com/fridzema/oxide-dock) ⭐ 107 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-16 - Vue 3 desktop app starter built on Tauri v2, with Tailwind CSS, Pinia, Vitest, Playwright, and automated cross-platform releases.
@@ -1792,7 +1792,7 @@ Payment utilities.
 
 ### Prerendering
 
-* [vue-genesis](https://github.com/fmfe/genesis) ⭐ 679 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-13 - 🔥Micro front end, micro service and lightweight solution based on Vue SSR🔥
+* [vue-genesis](https://github.com/fmfe/genesis) ⭐ 678 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-13 - 🔥Micro front end, micro service and lightweight solution based on Vue SSR🔥
 
   <!-- md-parser-end -->
 
@@ -1804,4 +1804,4 @@ Payment utilities.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
